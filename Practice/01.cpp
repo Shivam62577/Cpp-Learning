@@ -1,18 +1,22 @@
-// Write a program that asks the user to enter a number, and then enter a second number. The program should tell the user what the result of adding and subtracting the two numbers is.
+/*
+Write a program in C++ to dynamically allocate memory for two variables of data type integer and
+float using new operator. Print the values of these variables and then deallocate the memory using
+delete operator.
+*/
 
 #include<iostream>
 
 using namespace std;
-int main()
+int main(void)
 {
-    int a,b;
-    cout<<"Enter the first integer: ";
-    cin>>a;
-    cout<<"Enter the second number: ";
-    cin>>b;
+    int *ptr1 = new int(4); // ptr1 -> dynamically allocated int value: 4
+    float *ptr2 = new float(4); // ptr2 -> dynamically allocated float value: 4
 
-    cout<<a<< " + " <<b<< " is "<< a+b<<".\n";
-    cout<<a<< " - " <<b<< " is "<< a-b<<".\n";
+    cout<<*ptr1<<" "<<ptr1<<" "<<&ptr1<<endl;
+    cout<<*ptr2<<" "<<ptr2<<" "<<&ptr2<<endl;
+
+    delete ptr1;
+    delete ptr2;
 
     return 0;
 }
